@@ -1,0 +1,18 @@
+# Database file (local only)
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (agar use karo)
+venv/
+.env
+
+# IDE settings (optional)
+.vscode/
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
